@@ -1,100 +1,88 @@
-# 👋 Hi, I'm Elói Ramos — AI/Context Engineer & Founder
+# Hi, I'm Elói Ramos — Founder @ Agentis Studio
 
-I build **multi-agent AI systems**, **spec-driven engineering workflows**, and **offline-first SaaS architectures** designed for high-trust environments where privacy, reliability, and auditability are essential.
+I build validated MVPs in short cycles, focusing on audit-ready, traceable systems where spec-driven discipline and execution rigor are essential.
 
-I run a deep-tech venture studio (currently in stealth) focused on orchestrating and scaling products that combine **local-first AI**, **deterministic pipelines**, and **rigorous specification governance**.  
+I run a deep-tech venture studio (currently in stealth) focused on orchestrating and scaling products that combine **local-first AI**, **deterministic pipelines**, and **audit-grade specification governance**.
 My work sits at the intersection of **AI engineering**, **systems design**, and **product strategy** — ensuring every deliverable is **traceable, reproducible, and compliant by default**.
 
 ---
 
-## 🧭 What I Do
+## Active studio initiatives (selective public signal)
 
-- Engineer **spec-first** multi-agent systems and orchestration pipelines  
-- Build **local/on-device** AI workflows for privacy-critical use cases  
-- Design **offline-first architectures** with deterministic behavior  
-- Govern full product lifecycles using **technical specifications** and audit-ready documentation  
-- Architect AI Act–aligned compliance frameworks  
-- Lead end-to-end venture incubation: research → architecture → MVP  
-- Mentor AI collaborators inside heterogeneous multi-model ecosystems  
+- Regulated-domain, offline-first professional system
+- Infrastructure-grade tooling for safety-critical contexts
+- Early-stage system incubated within the studio
+- Privacy-first, local-only information management
+- EU compliance-oriented regulatory tooling
+- Internal build and execution infrastructure
+- Research initiative on systems and human factors
+- Structured preference and decision experimentation
+- Language-centric learning and signal extraction system
 
 ---
 
-## 🔧 Technical Focus Areas
+## What I Do
+
+- Engineer **spec-first** multi-agent systems and orchestration pipelines
+- Build **local/on-device** AI workflows for privacy-critical use cases
+- Design **offline-first architectures** with deterministic behavior
+- Govern full product lifecycles using **technical specifications** and due-diligence ready documentation
+- Architect AI Act–aligned compliance frameworks
+- Lead end-to-end venture incubation: research → architecture → MVP
+- Mentor AI collaborators inside heterogeneous multi-model ecosystems
+
+---
+
+## Technical Focus Areas
 
 ### Core Domains
-- Multi-Agent AI Orchestration  
-- Context Engineering  
-- Local-First / Offline-Only Architectures  
-- Safety-Aware & Compliance-Centric AI  
-- Specification Governance (OpenSpec / TechDocs)  
-- EU MDR / AI Act Alignment  
+- Multi-Agent AI Orchestration
+- Context Engineering
+- Local-First / Offline-Only Architectures
+- Safety-Aware & Compliance-Centric AI
+- Specification Governance (reviewable, deterministic)
+- EU MDR / AI Act Alignment
 
 ### Tooling & Workflow
-- Python, TypeScript, Swift  
-- VS Code, GitHub  
-- Multi-agent orchestration frameworks  
-- Deterministic code-gen pipelines  
-- Local RAG systems  
-- Frontier models (selective, purpose-bound usage)  
+- Python, TypeScript, Swift, VS Code, GitHub
+- Multi-agent orchestration frameworks
+- Deterministic code-gen pipelines
+- Local RAG systems
+- Frontier models (selective, purpose-bound usage)
 
 I focus on technologies that provide **engineer-level control**, **audit trails**, and **predictable behavior** — avoiding black-box dependencies whenever possible.
 
 ---
 
-## 🧠 Engineering Philosophy
+## Engineering Philosophy
 
-### 1. **Structure First, Code Second**  
+### 1. **Structure First, Code Second**
 Specs, constraints, and traceability are the foundation of high-trust systems.
 
-### 2. **Local-First for Privacy & Speed**  
+### 2. **Local-First for Privacy & Speed**
 Latency, reliability, and sovereignty matter. Everything that can run on-device, should.
 
-### 3. **Deterministic AI > Guesswork AI**  
+### 3. **Deterministic AI > Guesswork AI**
 Tools should behave predictably. Reproducibility is a feature.
 
-### 4. **Agentic Systems Need Governance**  
+### 4. **Agentic Systems Need Governance**
 Agents require context discipline, shared memory, and unified instruction layers.
 
-### 5. **Regulatory Alignment Is a Strategic Moat**  
-Compliance isn’t overhead — it’s a differentiator.
+### 5. **Regulatory Alignment Is a Strategic Moat**
+Compliance isn't overhead — it's a differentiator.
 
 ---
 
-## 📂 Public Repositories
+## Public Repositories
 
-Only **non-commercial**, **safe**, and **non-confidential** repositories appear here.  
+Only **non-commercial**, **safe**, and **non-confidential** repositories appear here.
 Active venture projects remain private inside the studio infrastructure.
 
 ---
 
-# 📱 Current Project — Mobile App (Codename: Solstice)
+## Connect With Me
 
-I’m currently designing the architecture and engineering framework for **Solstice**, a new offline-first mobile application focused on structured personal productivity and intelligent note workflows.
-
-The MVP explores:
-
-### **Core Principles**
-- 100% **local-first** (no cloud, no analytics, no data egress)  
-- Instant interaction with **on-device AI**  
-- Privacy as a design constraint  
-- Minimalist UX built for cognitive clarity  
-
-### **Early Feature Set (Non-Sensitive)**
-- Intelligent note expansion using deterministic, local AI  
-- Context-aware organization of study materials and personal notes  
-- Distraction-free writing workflow  
-- Local semantic search over user data (documents, notes)  
-- Zero-latency offline operation in low-connectivity environments  
-
-The project is built with a **privacy-first philosophy** and intentionally excludes medical, diagnostic, or regulated functionality.
-
-More will be shared publicly after the MVP is released.
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/elói-ramos  
-- GitHub: https://github.com/EloiRamos  
+- LinkedIn: https://linkedin.com/in/elói-ramos
+- GitHub: https://github.com/EloiRamos
 
 If you're working on **AI agents**, **local-first applications**, or **spec-driven engineering**, feel free to connect.
