@@ -1,88 +1,118 @@
-# Hi, I'm Elói Ramos — Founder @ Agentis Studio
+# Hi, I'm Elói Ramos — Founder of Agentis Studio
 
-I build validated MVPs in short cycles, focusing on audit-ready, traceable systems where spec-driven discipline and execution rigor are essential.
+I design and build governed AI systems for high-trust and enterprise environments.
 
-I run a deep-tech venture studio (currently in stealth) focused on orchestrating and scaling products that combine **local-first AI**, **deterministic pipelines**, and **audit-grade specification governance**.
-My work sits at the intersection of **AI engineering**, **systems design**, and **product strategy** — ensuring every deliverable is **traceable, reproducible, and compliant by default**.
+My work focuses on turning ambiguous product and operational requirements into traceable architectures, bounded execution workflows, validated MVPs and audit-ready engineering artifacts.
+
+I work across **AI systems architecture**, **context engineering**, **runtime governance**, **multi-agent orchestration** and **technical product strategy**.
 
 ---
 
-## Active studio initiatives (selective public signal)
+## Current Focus
 
-- Regulated-domain, offline-first professional system
-- Infrastructure-grade tooling for safety-critical contexts
-- Early-stage system incubated within the studio
-- Privacy-first, local-only information management
-- EU compliance-oriented regulatory tooling
-- Internal build and execution infrastructure
-- Research initiative on systems and human factors
-- Structured preference and decision experimentation
-- Language-centric learning and signal extraction system
+At Agentis Studio, I develop and incubate systems in areas including:
+
+- Enterprise AI runtime governance and execution authority
+- AI evaluation, evidence and reproducibility systems
+- Privacy-preserving and local-first applications
+- Regulated-domain workflow software
+- Multi-agent engineering and product-delivery infrastructure
+- Learning, readiness and decision-support platforms
+
+Some projects remain private or commercially restricted. Public repositories are selected to demonstrate engineering methods, architecture and validation discipline without exposing confidential product assets.
 
 ---
 
 ## What I Do
 
-- Engineer **spec-first** multi-agent systems and orchestration pipelines
-- Build **local/on-device** AI workflows for privacy-critical use cases
-- Design **offline-first architectures** with deterministic behavior
-- Govern full product lifecycles using **technical specifications** and due-diligence ready documentation
-- Architect AI Act–aligned compliance frameworks
-- Lead end-to-end venture incubation: research → architecture → MVP
-- Mentor AI collaborators inside heterogeneous multi-model ecosystems
+- Design spec-driven AI and software architectures
+- Engineer governed execution across models, agents, tools and external systems
+- Define policy, authorization and execution-contract boundaries
+- Build deterministic control layers around probabilistic AI systems
+- Design context, memory and evidence models for multi-agent workflows
+- Develop local-first and privacy-preserving systems when the use case requires them
+- Coordinate research, architecture, implementation, review and validation
+- Convert early-stage concepts into demonstrable, technically documented MVPs
+- Produce traceable engineering documentation suitable for review and due diligence
 
 ---
 
 ## Technical Focus Areas
 
-### Core Domains
-- Multi-Agent AI Orchestration
+### AI and Systems Architecture
+
+- AI Runtime Governance
 - Context Engineering
-- Local-First / Offline-Only Architectures
-- Safety-Aware & Compliance-Centric AI
-- Specification Governance (reviewable, deterministic)
-- EU MDR / AI Act Alignment
+- Multi-Agent Orchestration
+- Agent, Tool and Provider Authority Boundaries
+- Execution Contracts and Policy Enforcement
+- Evidence Lineage and Replay
+- Local and External Model Integration
+- Retrieval and Grounded AI Systems
 
-### Tooling & Workflow
-- Python, TypeScript, Swift, VS Code, GitHub
-- Multi-agent orchestration frameworks
-- Deterministic code-gen pipelines
-- Local RAG systems
-- Frontier models (selective, purpose-bound usage)
+### Engineering Discipline
 
-I focus on technologies that provide **engineer-level control**, **audit trails**, and **predictable behavior** — avoiding black-box dependencies whenever possible.
+- Specification-Driven Development
+- Deterministic Validation Pipelines
+- Architecture and Implementation Reviews
+- Traceability and Reproducibility
+- Fail-Closed System Design
+- Audit-Ready Documentation
+- Human and Agent Review Gates
+
+### Technologies
+
+- TypeScript
+- Python
+- React and Next.js
+- Node.js
+- PostgreSQL
+- Git and GitHub
+- Local and hosted LLMs
+- Retrieval systems
+- Multi-model engineering workflows
 
 ---
 
-## Engineering Philosophy
+## Engineering Principles
 
-### 1. **Structure First, Code Second**
-Specs, constraints, and traceability are the foundation of high-trust systems.
+### 1. Authority Before Execution
 
-### 2. **Local-First for Privacy & Speed**
-Latency, reliability, and sovereignty matter. Everything that can run on-device, should.
+An AI system being capable of an action does not mean it is authorized to perform it.
 
-### 3. **Deterministic AI > Guesswork AI**
-Tools should behave predictably. Reproducibility is a feature.
+### 2. Deterministic Control Around Probabilistic Systems
 
-### 4. **Agentic Systems Need Governance**
-Agents require context discipline, shared memory, and unified instruction layers.
+Models may be probabilistic. Policy, authorization, validation and evidence should not be.
 
-### 5. **Regulatory Alignment Is a Strategic Moat**
-Compliance isn't overhead — it's a differentiator.
+### 3. Evidence Must Be Reconstructible
+
+Important decisions should be traceable to their inputs, policies, approvals, execution boundaries and resulting evidence.
+
+### 4. Architecture Before Accidental Complexity
+
+Clear contracts, constraints and responsibility boundaries reduce implementation risk and make systems easier to review.
+
+### 5. Local and External AI Are Deployment Choices
+
+The correct architecture depends on privacy, capability, sovereignty, latency and operational requirements. Governance must remain independent of the selected provider.
+
+### 6. Agentic Systems Require Explicit Governance
+
+Agents need bounded authority, controlled context, tool restrictions, approval gates and observable execution history.
 
 ---
 
 ## Public Repositories
 
-Only **non-commercial**, **safe**, and **non-confidential** repositories appear here.
-Active venture projects remain private inside the studio infrastructure.
+Public repositories are selected demonstrations of architecture, engineering discipline and product-development methods.
+
+Commercially sensitive projects, private datasets and active venture assets remain outside the public GitHub surface.
 
 ---
 
-## Connect With Me
+## Connect
 
 - LinkedIn: https://linkedin.com/in/elói-ramos
 - GitHub: https://github.com/EloiRamos
 
-If you're working on **AI agents**, **local-first applications**, or **spec-driven engineering**, feel free to connect.
+I am interested in conversations around enterprise AI, runtime governance, agentic systems, automation and specification-driven engineering.
