@@ -108,6 +108,23 @@ Public repositories are selected demonstrations of architecture, engineering dis
 
 Commercially sensitive projects, private datasets and active venture assets remain outside the public GitHub surface.
 
+### LEGACYBRIDGE
+
+Enterprise legacy integration and modernization platform, featuring governed AI assistance, durable approval workflows, reconciliation and auditable execution. Simulated engagement.
+
+[Source](https://github.com/EloiRamos/legacybridge-platform) · [Video case study](https://youtu.be/8KhG-c1BBUc) · [Original proof of concept](https://github.com/EloiRamos/legacybridge)
+
+### LEXCARB
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EloiRamos/lexcarb-cbam/v0.9.0/assets/identity/lexcarb-identity-v1.0/lexcarb-wordmark-white.svg">
+  <img src="https://raw.githubusercontent.com/EloiRamos/lexcarb-cbam/v0.9.0/assets/identity/lexcarb-identity-v1.0/lexcarb-wordmark.svg" width="160" alt="LEXCARB">
+</picture>
+
+Deterministic CBAM reporting and filing infrastructure with traceable calculations, filing outputs and audit evidence. Portfolio project with synthetic data, licensed under AGPL-3.0-only.
+
+[Website](https://lexcarb.agentisstudio.com) · [Live demo](https://lexcarb.vercel.app) · [Source](https://github.com/EloiRamos/lexcarb-cbam) · [Case study](https://github.com/EloiRamos/lexcarb-cbam/blob/main/docs/case-study.md) · [Walkthrough](https://youtu.be/o8CiLseIHJo)
+
 ---
 
 ## Connect
